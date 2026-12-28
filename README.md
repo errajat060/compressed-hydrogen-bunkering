@@ -1,0 +1,58 @@
+# How does compressed hydrogen warm during vessel refueling?
+
+An independent, educational ideal-gas model of a single rigid vessel filling from a prescribed inlet. The calculation illustrates mass and energy balances, not a practical bunkering design.
+
+**Important:** There is **no measured validation**. This simplified model is **not for real-world safety, operational, engineering design, or sizing decisions**. Hydrogen can deviate substantially from ideal-gas behavior at high pressure; the illustrative 350 bar case is deliberately not a reliable prediction.
+
+## Run
+
+Requires Python 3.10 or later; there are no third-party dependencies. From this folder:
+
+```sh
+python3 bunkering.py
+python3 -m unittest discover -s tests -v
+```
+
+The runnable example assumes a 2 m³ vessel, initially at 20 bar absolute and 300 K, supplied at 280 K and a constant 0.02 kg/s until 350 bar absolute. All values are illustrative assumptions, **not thesis inputs or measurements**.
+
+### MATLAB comparison
+
+The independent implementation in `matlab/bunkering.m` evaluates the same model at a target pressure. Its arguments are volume, initial pressure, initial temperature, inlet temperature, mass flow, target pressure, specific gas constant and heat-capacity ratio, in the SI units described below. It returns time, mass, temperature, pressure and internal energy. MATLAB requires a separately licensed installation; it is not a Python dependency.
+
+To run one headless, single-computational-thread MATLAB session and compare five cases and invalid-input handling with Python, use the actual path to your MATLAB executable:
+
+```sh
+python3 tests/compare_matlab.py /Applications/MATLAB_R2026b.app/bin/matlab
+```
+
+The example, zero-duration, cooling, faster-flow and custom-property cases agreed with Python on macOS using MATLAB 26.2.0.3386108 (R2026b), to a relative tolerance of 1e-11. This is a cross-check of implementations, **not empirical validation**.
+
+## Model and solution
+
+Use SI units in the API: volume in m³, absolute pressure in Pa, temperature in K, mass flow in kg/s and time in seconds. A constant hydrogen specific gas constant of 4124 J/(kg K) and heat-capacity ratio of 1.4 are illustrative approximations. The model assumes a well-mixed ideal gas, constant heat capacities and inlet temperature, fixed vessel volume, constant incoming mass flow and an adiabatic vessel. It neglects changes in kinetic and potential energy, wall thermal mass and heat transfer, pressure losses, upstream supply limits, spatial gradients, real-gas effects and all control and safety systems. It does not assess whether the prescribed mass flow is physically achievable.
+
+Let `m0 = P0 V / (R T0)`, `cv = R/(gamma-1)` and `cp = gamma cv`. With no outflow, `m(t) = m0 + mdot t`. The unsteady energy balance is `m(t) cv T(t) = m0 cv T0 + mdot t cp Tin`; pressure follows from `P(t) = m(t) R T(t)/V`. Inlet enthalpy, not internal energy, accounts for flow work at the control-volume boundary.
+
+For a target pressure at least as large as the initial pressure, the exact fill time is
+`t = (Ptarget - P0) V / (mdot gamma R Tin)`.
+The code evaluates this closed-form solution directly; a numerical or optimization solver is unnecessary for these assumptions. It requires positive, finite model parameters, a heat-capacity ratio greater than one, and nonnegative finite time. The target pressure must be finite and at least the initial pressure; equality gives zero duration. These checks do not establish physical feasibility.
+
+## Inspiration and credits
+
+The topic was inspired by R.S. Rademaker, *Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels*, master's thesis, TU Delft, 2024. [Repository record](https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb). Thank you to the author and contributors for their research. This project is independently formulated; it does not reproduce or validate the thesis model, data, figures, results, or recommendations. See [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md).
+
+Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). GitHub Copilot assisted with implementation, documentation and verification. The thesis author is credited for inspiration, not as a contributor to this project.
+
+## Software and methods used
+
+| Software or method | Contribution |
+|---|---|
+| Python 3.14.6 | Language and runtime used to run the example and independent numerical check on macOS. |
+| Python standard library | `dataclasses` and `math` support the model; `unittest` runs its tests. No third-party Python packages are required. Python has its [own license](https://docs.python.org/3/license.html). |
+| MATLAB 26.2.0.3386108 (R2026b) | Independent implementation and one headless, single-computational-thread cross-check; requires a separate MATLAB license. |
+| GitHub Copilot desktop app 1.8.0 | AI-assisted development, documentation and verification in this session. |
+| Analytical solution | The production calculation uses the closed-form mass and energy balances, not a numerical or optimization solver. A separate Python explicit-Euler integration was used as a consistency check, not as measured validation. |
+
+## License
+
+Original project code is licensed under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. This does not grant rights to the referenced thesis or other third-party materials.
