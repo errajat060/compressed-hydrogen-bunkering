@@ -1,4 +1,4 @@
-# How does compressed hydrogen warm during vessel refueling?
+# Why does a hydrogen vessel get hot when it is filled?
 
 **Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 
@@ -107,14 +107,14 @@ Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099]
 
 ## The other small models in this series
 
-- [Offshore wind to hydrogen: water-aware dispatch](https://github.com/errajat060/offshore-wind-hydrogen-water)
-- [Hydrogen direct reduction: a simplified balance](https://github.com/errajat060/hydrogen-dri-steel-balance)
-- [Solar–hydrogen microgrid sizing](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
-- [Electrolyzer waste heat for district energy](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
+- [Can an offshore wind plant make hydrogen and its own water?](https://github.com/errajat060/offshore-wind-hydrogen-water)
+- [How much electricity does iron from hydrogen need?](https://github.com/errajat060/hydrogen-dri-steel-balance)
+- [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
+- [Can the waste heat of an electrolyzer warm homes?](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
 
 ## How to cite
 
-R. Kumar, "How does compressed hydrogen warm during vessel refueling?," 2026. [Online]. Available: https://github.com/errajat060/compressed-hydrogen-bunkering
+R. Kumar, "Why does a hydrogen vessel get hot when it is filled?," 2026. [Online]. Available: https://github.com/errajat060/compressed-hydrogen-bunkering
 
 Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
 

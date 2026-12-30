@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "How does compressed hydrogen warm during vessel refueling?"
+title: "Why does a hydrogen vessel get hot when it is filled?"
 authors:
   - family-names: Kumar
     given-names: Rajat
