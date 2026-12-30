@@ -1,7 +1,15 @@
 # How does compressed hydrogen warm during vessel refueling?
 
+**Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
+
+**Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+
+[![Tests](https://github.com/errajat060/compressed-hydrogen-bunkering/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/compressed-hydrogen-bunkering/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](bunkering.py)
 [![MATLAB](https://img.shields.io/badge/MATLAB-e16737)](matlab)
 
@@ -9,7 +17,32 @@ An independent, educational ideal-gas model of a single rigid vessel filling fro
 
 **Important:** There is **no measured validation**. This simplified model is **not for real-world safety, operational, engineering design, or sizing decisions**. Hydrogen can deviate substantially from ideal-gas behavior at high pressure; the illustrative 350 bar case is deliberately not a reliable prediction.
 
-## Run
+## New to the topic? Start here
+
+Fill a bottle with gas quickly and it gets warm, because the incoming gas pushes on the gas that is already inside. This model follows the mass, temperature and pressure of one hydrogen vessel while it fills.
+
+**Guess first:** Hydrogen flows in at 280 K, colder than the 300 K in the vessel. Does the vessel cool down?
+
+<details>
+<summary>Show the answer</summary>
+
+No. In this model it warms to 385 K. The flow work of the incoming gas is turned into heat, and no heat can leave the vessel.
+
+</details>
+
+## Results
+
+| Example | Start | End |
+|---|---:|---:|
+| Pressure, bar absolute | 20 | 350 |
+| Temperature, K | 300 | 385.2 |
+| Hydrogen in the vessel, kg | 3.2 | 44.1 |
+
+Filling the 2 m³ vessel at 0.02 kg/s takes 34 minutes.
+
+These numbers come from the example in this repository, not from a real plant.
+
+## Run it
 
 Requires Python 3.10 or later; there are no third-party dependencies. From this folder:
 
@@ -42,7 +75,7 @@ For a target pressure at least as large as the initial pressure, the exact fill 
 `t = (Ptarget - P0) V / (mdot gamma R Tin)`.
 The code evaluates this closed-form solution directly; a numerical or optimization solver is unnecessary for these assumptions. It requires positive, finite model parameters, a heat-capacity ratio greater than one, and nonnegative finite time. The target pressure must be finite and at least the initial pressure; equality gives zero duration. These checks do not establish physical feasibility.
 
-## Inspiration and credits
+## Where the question comes from
 
 The topic was inspired by R.S. Rademaker, *Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels*, master's thesis, TU Delft, 2024. [Repository record](https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb). Thank you to the author and contributors for their research. This project is independently formulated; it does not reproduce or validate the thesis model, data, figures, results, or recommendations. See [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md).
 
@@ -58,6 +91,19 @@ Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099]
 | GitHub Copilot desktop app 1.8.0 | AI-assisted development, documentation and verification in this session. |
 | Analytical solution | The production calculation uses the closed-form mass and energy balances, not a numerical or optimization solver. A separate Python explicit-Euler integration was used as a consistency check, not as measured validation. |
 
-## License
+## Limits
+
+- Ideal gas with constant heat capacities; real hydrogen differs clearly at 350 bar.
+- No heat reaches the vessel wall, so the real temperature rise would be smaller.
+- One vessel, a constant flow, and no control or safety system.
+
+## The other small models in this series
+
+- [Offshore wind to hydrogen: water-aware dispatch](https://github.com/errajat060/offshore-wind-hydrogen-water)
+- [Hydrogen direct reduction: a simplified balance](https://github.com/errajat060/hydrogen-dri-steel-balance)
+- [Solar–hydrogen microgrid sizing](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
+- [Electrolyzer waste heat for district energy](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
+
+## Licence
 
 Original project code is licensed under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. This does not grant rights to the referenced thesis or other third-party materials.
