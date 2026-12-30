@@ -1,0 +1,48 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
+\usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={Why does a hydrogen vessel get hot when it is filled?},pdfauthor={Rajat Kumar}}\urlstyle{same}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true,showstringspaces=false}
+\emergencystretch=1.5em
+\title{Why does a hydrogen vessel get hot when it is filled?}
+\author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/compressed-hydrogen-bunkering}\\30 December 2026}}
+\begin{document}\maketitle
+\begin{abstract}A vessel that is filled with compressed hydrogen warms up, even if the incoming gas is colder. A closed energy balance for an ideal gas without heat loss gives 385 K after filling from 20 to 350 bar with gas at 280 K. The same balance with real hydrogen properties gives 396 K and 17 \% less hydrogen in the vessel. The colder the incoming gas and the fuller the vessel at the start, the smaller the temperature rise.\end{abstract}
+\begin{IEEEkeywords}hydrogen, compressed gas, refueling, energy balance, real gas\end{IEEEkeywords}
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent short paper on a small educational model, not peer reviewed and not a publication of any university. The author of the thesis \cite{thesis} was not involved and has not reviewed it. AI tools helped with code and text.}\endgroup
+
+\section{Introduction}
+Ships on rivers can carry hydrogen as a compressed gas. When it flows into a vessel, the gas already inside is compressed and warms up. Rademaker \cite{thesis} studies this for inland cargo vessels. This paper asks a small part of the question: how warm does the gas get if no heat can leave, and how wrong is the ideal gas law here? Only the topic comes from the thesis.
+\section{Method}
+A vessel of 2 m\textsuperscript{3} starts at pressure $p_0$ and $T_0 = 300$ K. Hydrogen flows in at a constant 0.02 kg/s and $T_{in} = 280$ K. With the mass $m$, internal energy $u$ and inlet enthalpy $h_{in}$ the balance is
+\begin{equation} m\,u = m_0 u_0 + \int h_{in}\, dm. \end{equation}
+The gas brings its enthalpy and not only its internal energy, because it is pushed in. For an ideal gas with constant heat capacities this gives
+\begin{equation} T = \frac{m_0 T_0 + (m - m_0)\,\gamma T_{in}}{m}, \qquad t = \frac{(p - p_0)V}{\dot m\,\gamma R\, T_{in}} \end{equation}
+with $\gamma = 1.4$ and $R = 4124$ J/(kg K). For a nearly empty vessel $T$ approaches $\gamma T_{in} = 392$ K.
+
+The second calculation takes density, internal energy and enthalpy of hydrogen from CoolProp \cite{coolprop} and solves (1) in 400 pressure steps. The inlet enthalpy is taken at 280 K and the pressure in the vessel. Vessel size, flow and temperatures are assumptions.
+\section{Results and Discussion}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figure.png}\caption{Temperature during filling and end temperature for different starting pressures (ideal gas).}\end{figure}
+\begin{table}[t]\centering\caption{Vessel filled to 350 bar, ideal and real gas}\footnotesize\begin{adjustbox}{max width=\columnwidth}\begin{tabular}{rrrrrr}\toprule start, bar & inlet, K & ideal, K & real, K & ideal, kg & real, kg \\ \midrule 5 & 280 & 390.3 & 401.8 & 43.5 & 36.1 \\ 20 & 280 & 385.2 & 395.8 & 44.1 & 36.6 \\ 100 & 280 & 360.4 & 366.6 & 47.1 & 39.1 \\ 20 & 240 & 333.7 & 346.1 & 50.9 & 41.1 \\ 20 & 310 & 423.2 & 432.6 & 40.1 & 33.9 \\ \bottomrule\end{tabular}\end{adjustbox}\end{table}
+Table~I compares both calculations. In the main case the ideal gas ends at 385 K after 34 minutes. The temperature rises quickly at first and slowly later (Fig.~1), because at high pressure each new kilogram meets much more gas.
+
+The real gas is about 10 K hotter. More important is the mass: 36.6 instead of 44.1 kg, so the ideal gas law promises 20 \% too much hydrogen. At 350 bar and 385 K the compressibility factor is 1.18. For a rough temperature the simple formula is useful, but it should not be used to size a vessel.
+
+Cooling the inlet gas from 280 to 240 K lowers the end temperature by about 50 K and adds 4.5 kg in the real-gas case.
+\section{Verification}
+The ideal-gas model is written in Python and separately in MATLAB, and a step-by-step integration in Python gives the same result as the formula. The real-gas calculation was done only in Python with CoolProp 8.2.0. None of the results were compared with measurements.
+\section{Limitations}
+No heat reaches the wall, so a real vessel stays cooler. Pressure loss, the supply tank, uneven temperatures and all safety systems are missing. The flow is prescribed and not calculated.
+\section{Conclusion}
+Compression heats the gas by almost 100 K if no heat is lost. The ideal gas law predicts the temperature within about 13 K but overestimates the mass by about 20 \%. The next step is a wall that takes up heat.
+\section*{Code and Data}
+All code and inputs are in the repository named above under the MIT licence. Software: Python with CoolProp, SciPy and Matplotlib; MATLAB R2026b.
+\section*{Acknowledgment}
+Thank you to the author of the thesis for making it public. All rights to it stay with its owner.
+\begin{thebibliography}{9}
+\bibitem{thesis} R. S. Rademaker, ``Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels,'' M.S. thesis, Delft University of Technology, Delft, The Netherlands, 2024. [Online]. Available: \url{https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb}
+\bibitem{coolprop} I. H. Bell, J. Wronski, S. Quoilin, and V. Lemort, ``Pure and Pseudo-pure Fluid Thermophysical Property Evaluation and the Open-Source Thermophysical Property Library CoolProp,'' \textit{Industrial \& Engineering Chemistry Research}, vol. 53, no. 6, pp. 2498--2508, 2014, doi: \href{https://doi.org/10.1021/ie4033999}{\nolinkurl{10.1021/ie4033999}}.
+\end{thebibliography}
+\clearpage\onecolumn\appendices
+\section{Ideal-gas model in MATLAB}\lstinputlisting{../matlab/bunkering.m}
+\section{Real-gas calculation in Python}\lstinputlisting{real_gas.py}
+\end{document}
