@@ -6,6 +6,7 @@
 
 [![Tests](https://github.com/errajat060/compressed-hydrogen-bunkering/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/compressed-hydrogen-bunkering/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/compressed-hydrogen-bunkering/)
 [![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
@@ -20,6 +21,8 @@ An independent, educational ideal-gas model of a single rigid vessel filling fro
 ## New to the topic? Start here
 
 Fill a bottle with gas quickly and it gets warm, because the incoming gas pushes on the gas that is already inside. This model follows the mass, temperature and pressure of one hydrogen vessel while it fills.
+
+**[Open the animated page](https://errajat060.github.io/compressed-hydrogen-bunkering/)**: charts, sliders and a 3D view in the browser, no installation. `python reading_page.py` builds it from the model.
 
 **Guess first:** Hydrogen flows in at 280 K, colder than the 300 K in the vessel. Does the vessel cool down?
 
