@@ -1,5 +1,10 @@
 # How does compressed hydrogen warm during vessel refueling?
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](bunkering.py)
+[![MATLAB](https://img.shields.io/badge/MATLAB-e16737)](matlab)
+
 An independent, educational ideal-gas model of a single rigid vessel filling from a prescribed inlet. The calculation illustrates mass and energy balances, not a practical bunkering design.
 
 **Important:** There is **no measured validation**. This simplified model is **not for real-world safety, operational, engineering design, or sizing decisions**. Hydrogen can deviate substantially from ideal-gas behavior at high pressure; the illustrative 350 bar case is deliberately not a reliable prediction.
