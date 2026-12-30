@@ -8,10 +8,10 @@
 \begin{document}\maketitle
 \begin{abstract}A vessel that is filled with compressed hydrogen warms up, even if the incoming gas is colder. A closed energy balance for an ideal gas without heat loss gives 385 K after filling from 20 to 350 bar with gas at 280 K. The same balance with real hydrogen properties gives 396 K and 17 \% less hydrogen in the vessel. The colder the incoming gas and the fuller the vessel at the start, the smaller the temperature rise.\end{abstract}
 \begin{IEEEkeywords}hydrogen, compressed gas, refueling, energy balance, real gas\end{IEEEkeywords}
-\begingroup\renewcommand\thefootnote{}\footnotetext{Independent short paper on a small educational model, not peer reviewed and not a publication of any university. The author of the thesis \cite{thesis} was not involved and has not reviewed it. AI tools helped with code and text.}\endgroup
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent short paper on a small educational model, not peer reviewed and not a publication of any university. The author of the topic source \cite{source} was not involved and has not reviewed it. AI tools helped with code and text.}\endgroup
 
 \section{Introduction}
-Ships on rivers can carry hydrogen as a compressed gas. When it flows into a vessel, the gas already inside is compressed and warms up. Rademaker \cite{thesis} studies this for inland cargo vessels. This paper asks a small part of the question: how warm does the gas get if no heat can leave, and how wrong is the ideal gas law here? Only the topic comes from the thesis.
+Ships on rivers can carry hydrogen as a compressed gas. When it flows into a vessel, the gas already inside is compressed and warms up. Rademaker \cite{source} studies this for inland cargo vessels. This paper asks a small part of the question: how warm does the gas get if no heat can leave, and how wrong is the ideal gas law here? Only the topic comes from that work.
 \section{Method}
 A vessel of 2 m\textsuperscript{3} starts at pressure $p_0$ and $T_0 = 300$ K. Hydrogen flows in at a constant 0.02 kg/s and $T_{in} = 280$ K. With the mass $m$, internal energy $u$ and inlet enthalpy $h_{in}$ the balance is
 \begin{equation} m\,u = m_0 u_0 + \int h_{in}\, dm. \end{equation}
@@ -37,9 +37,9 @@ Compression heats the gas by almost 100 K if no heat is lost. The ideal gas law 
 \section*{Code and Data}
 All code and inputs are in the repository named above under the MIT licence. Software: Python with CoolProp, SciPy and Matplotlib; MATLAB R2026b.
 \section*{Acknowledgment}
-Thank you to the author of the thesis for making it public. All rights to it stay with its owner.
+Thank you to the author of the topic source for making it public. All rights to it stay with its owner.
 \begin{thebibliography}{9}
-\bibitem{thesis} R. S. Rademaker, ``Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels,'' M.S. thesis, Delft University of Technology, Delft, The Netherlands, 2024. [Online]. Available: \url{https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb}
+\bibitem{source} R. S. Rademaker, ``Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels,'' Delft University of Technology, Delft, The Netherlands, 2024. [Online]. Available: \url{https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb}
 \bibitem{coolprop} I. H. Bell, J. Wronski, S. Quoilin, and V. Lemort, ``Pure and Pseudo-pure Fluid Thermophysical Property Evaluation and the Open-Source Thermophysical Property Library CoolProp,'' \textit{Industrial \& Engineering Chemistry Research}, vol. 53, no. 6, pp. 2498--2508, 2014, doi: \href{https://doi.org/10.1021/ie4033999}{\nolinkurl{10.1021/ie4033999}}.
 \end{thebibliography}
 \clearpage\onecolumn\appendices

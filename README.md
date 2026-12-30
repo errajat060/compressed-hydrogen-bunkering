@@ -62,7 +62,7 @@ python3 bunkering.py
 python3 -m unittest discover -s tests -v
 ```
 
-The runnable example assumes a 2 m³ vessel, initially at 20 bar absolute and 300 K, supplied at 280 K and a constant 0.02 kg/s until 350 bar absolute. All values are illustrative assumptions, **not thesis inputs or measurements**.
+The runnable example assumes a 2 m³ vessel, initially at 20 bar absolute and 300 K, supplied at 280 K and a constant 0.02 kg/s until 350 bar absolute. All values are illustrative assumptions, **not measurements**.
 
 ### MATLAB comparison
 
@@ -88,9 +88,9 @@ The code evaluates this closed-form solution directly; a numerical or optimizati
 
 ## Where the question comes from
 
-The topic was inspired by R.S. Rademaker, *Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels*, master's thesis, TU Delft, 2024. [Repository record](https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb). Thank you to the author and contributors for their research. This project is independently formulated; it does not reproduce or validate the thesis model, data, figures, results, or recommendations. See [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md).
+Topic source: R.S. Rademaker, *Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels*, TU Delft, 2024. [Repository record](https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb). Thank you to the author and contributors for their research. This project is independently formulated; it does not reproduce or validate the source's model, data, figures, results, or recommendations. See [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md).
 
-Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). GitHub Copilot assisted with implementation, documentation and verification. The thesis author is credited for inspiration, not as a contributor to this project.
+Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). GitHub Copilot assisted with implementation, documentation and verification. The source author is credited for inspiration, not as a contributor to this project.
 
 ## Software and methods used
 
@@ -117,4 +117,4 @@ Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099]
 
 ## Licence
 
-Original project code is licensed under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. This does not grant rights to the referenced thesis or other third-party materials.
+Original project code is licensed under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. This does not grant rights to the referenced source or other third-party materials.

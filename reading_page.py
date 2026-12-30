@@ -13,8 +13,8 @@ def study():
     half = f.state_at(f.time_to_pressure(100e5)); share = (half.temperature_k - 300)/(last.temperature_k - 300)
     starts = [5, 20, 50, 100, 200]; tin, p0 = list(range(230, 311, 10)), [5, 10, 20, 35, 50, 75, 100, 150, 200]
     e = [[end(p, t) for p in p0] for t in tin]
-    return dict(repo='compressed-hydrogen-bunkering', thanks='Thank you to the author. I took only the topic from this thesis. The model, the numbers and the text here are my own.',
-      refs=[('R. S. Rademaker', 'Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels', 'Master&#39;s thesis, TU Delft, 2024', 'https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb')],
+    return dict(repo='compressed-hydrogen-bunkering', thanks='Thank you to the author. I took only the topic from this work. The model, the numbers and the text here are my own.',
+      refs=[('R. S. Rademaker', 'Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels', 'TU Delft, 2024', 'https://repository.tudelft.nl/record/uuid:b6f994c2-0d0a-4495-a69e-6642d03059cb')],
       title='Why does a hydrogen vessel get hot when you fill it?',
       lead='If you have ever pumped up a bicycle tyre, you know the pump gets warm. A hydrogen vessel does the same when it is filled. I follow one vessel here from 20 to 350 bar.',
       guess=('the hydrogen flows in at 280 K, colder than the 300 K in the vessel. Does the vessel cool down?', f'No. In this model it warms to {last.temperature_k:.0f} K, about {last.temperature_k-273.15:.0f} °C, because no heat can leave the vessel.'),
