@@ -17,6 +17,10 @@ An independent, educational ideal-gas model of a single rigid vessel filling fro
 
 **Important:** There is **no measured validation**. This simplified model is **not for real-world safety, operational, engineering design, or sizing decisions**. Hydrogen can deviate substantially from ideal-gas behavior at high pressure; the illustrative 350 bar case is deliberately not a reliable prediction.
 
+![Animated chart: the hydrogen warms from 300 to 385 K while the vessel fills in 34 minutes](figures/animation.gif)
+
+*`python animate.py` draws this figure from the model. It needs Matplotlib.*
+
 ## New to the topic? Start here
 
 Fill a bottle with gas quickly and it gets warm, because the incoming gas pushes on the gas that is already inside. This model follows the mass, temperature and pressure of one hydrogen vessel while it fills.
