@@ -1,17 +1,21 @@
 {
  "# J/(kg K)": [
   "=",
+  "=",
   "="
  ],
  "# K (# °C) with # kg in the vessel": [
   "# K (# °C) mit # kg im Tank",
-  "# K (# °C) con # kg nel serbatoio"
+  "# K (# °C) con # kg nel serbatoio",
+  "# K (# °C), ਸਿਲੰਡਰ ’ਚ # ਕਿਲੋ"
  ],
  "# K, # kg/s": [
+  "=",
   "=",
   "="
  ],
  "# bar": [
+  "=",
   "=",
   "="
  ],
@@ -21,59 +25,73 @@
  ],
  ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. I built this small model to learn the topic. The inputs are made up and I have not checked it against measurements.": [
   ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Ich habe dieses kleine Modell gebaut, um das Thema zu lernen. Die Eingaben sind erfunden und ich habe es nicht mit Messungen verglichen.",
-  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure."
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure.",
+  ", ਪਾਵਰ ਇੰਜੀਨੀਅਰਿੰਗ ’ਚ ਮਾਸਟਰ ਦੀ ਪੜ੍ਹਾਈ, BTU Cottbus-Senftenberg। ਇਹ ਛੋਟਾ ਨਮੂਨਾ ਸਿੱਖਣ ਲਈ ਬਣਾਇਆ ਆ। ਇਸ ਦੇ ਅੰਕੜੇ ਮੰਨੇ ਹੋਏ ਨੇ, ਤੇ ਅਸਲੀ ਮਸ਼ੀਨ ਨਾਲ ਮਿਲਾਏ ਨਹੀਂ ਗਏ।"
  ],
  "All projects and case studies": [
   "Alle Projekte und Fallstudien",
-  "Tutti i progetti e casi di studio"
+  "Tutti i progetti e casi di studio",
+  "ਸਾਰੇ ਪ੍ਰੋਜੈਕਟ ਪੰਜਾਬੀ ’ਚ"
  ],
  "All results in #D": [
   "Alle Ergebnisse in #D",
-  "Tutti i risultati in #D"
+  "Tutti i risultati in #D",
+  "ਸਾਰੇ ਨਤੀਜੇ #D ਤਸਵੀਰ ’ਚ"
  ],
  "An emptier vessel gets hotter": [
   "Ein leererer Tank wird heißer",
-  "Un serbatoio più vuoto si scalda di più"
+  "Un serbatoio più vuoto si scalda di più",
+  "ਖ਼ਾਲੀ ਸਿਲੰਡਰ ਵੱਧ ਗਰਮ ਹੁੰਦਾ ਆ"
  ],
  "Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels": [
+  "=",
   "=",
   "="
  ],
  "At # bar, # % of the temperature rise has already happened. After that there is so much gas in the vessel that a bit more hardly changes the temperature.": [
   "Bei # bar sind schon # % des Temperaturanstiegs geschehen. Danach ist so viel Gas im Tank, dass etwas mehr die Temperatur kaum noch ändert.",
-  "A # bar è già avvenuto il # % dell'aumento di temperatura. Poi nel serbatoio c'è così tanto gas che un po' di più cambia appena la temperatura."
+  "A # bar è già avvenuto il # % dell'aumento di temperatura. Poi nel serbatoio c'è così tanto gas che un po' di più cambia appena la temperatura.",
+  "# ਬਾਰ ਤੱਕ ਹੀ # % ਗਰਮੀ ਵਧ ਚੁੱਕੀ ਹੁੰਦੀ ਆ। ਉਸ ਤੋਂ ਬਾਅਦ ਸਿਲੰਡਰ ’ਚ ਇੰਨੀ ਗੈਸ ਹੁੰਦੀ ਆ ਕਿ ਹੋਰ ਗੈਸ ਨਾਲ ਤਾਪਮਾਨ ਬਹੁਤ ਘੱਟ ਬਦਲਦਾ ਆ।"
  ],
  "At a constant # kg/s the mass grows from # to # kg. With a faster flow it would be done sooner, but just as hot, because my model loses no heat.": [
   "Bei konstant # kg/s wächst die Masse von # auf # kg. Mit mehr Durchfluss ginge es schneller, aber genauso heiß, weil mein Modell keine Wärme verliert.",
-  "Con # kg/s costanti la massa cresce da # a # kg. Con un flusso maggiore finirebbe prima, ma ugualmente caldo, perché il mio modello non perde calore."
+  "Con # kg/s costanti la massa cresce da # a # kg. Con un flusso maggiore finirebbe prima, ma ugualmente caldo, perché il mio modello non perde calore.",
+  "ਹਰ ਸਕਿੰਟ # ਕਿਲੋ ਗੈਸ ਆਉਂਦੀ ਆ, ਤੇ ਸਿਲੰਡਰ ’ਚ ਗੈਸ # ਤੋਂ # ਕਿਲੋ ਹੋ ਜਾਂਦੀ ਆ। ਤੇਜ਼ ਭਰੀਏ ਤਾਂ ਕੰਮ ਜਲਦੀ ਮੁੱਕੇਗਾ, ਪਰ ਗਰਮੀ ਓਨੀ ਹੀ ਹੋਵੇਗੀ, ਕਿਉਂਕਿ ਇਸ ਹਿਸਾਬ ’ਚ ਗਰਮੀ ਬਾਹਰ ਨਹੀਂ ਜਾਂਦੀ।"
  ],
  "By": [
   "Von",
-  "Di"
+  "Di",
+  "ਲੇਖਕ:"
  ],
  "Change the temperature of the incoming gas and the pressure at the start. The vessel always starts at # K and ends at # bar.": [
   "Ändern Sie die Temperatur des einströmenden Gases und den Anfangsdruck. Der Tank startet immer bei # K und endet bei # bar.",
-  "Cambiate la temperatura del gas in ingresso e la pressione iniziale. Il serbatoio parte sempre da # K e finisce a # bar."
+  "Cambiate la temperatura del gas in ingresso e la pressione iniziale. Il serbatoio parte sempre da # K e finisce a # bar.",
+  "ਆਉਂਦੀ ਗੈਸ ਦਾ ਤਾਪਮਾਨ ਤੇ ਸ਼ੁਰੂ ਦਾ ਦਬਾਅ ਬਦਲ ਕੇ ਦੇਖੋ। ਸਿਲੰਡਰ ਸਦਾ # K ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਆ ਤੇ # ਬਾਰ ’ਤੇ ਮੁੱਕਦਾ ਆ।"
  ],
  "Charts": [
   "Kurven",
-  "Grafici"
+  "Grafici",
+  "ਤਸਵੀਰਾਂ"
  ],
  "Code and references": [
   "Code und Quellen",
-  "Codice e fonti"
+  "Codice e fonti",
+  "ਕੋਡ ਤੇ ਸਰੋਤ"
  ],
  "End temperature": [
   "Endtemperatur",
-  "Temperatura finale"
+  "Temperatura finale",
+  "ਅਖ਼ੀਰਲਾ ਤਾਪਮਾਨ"
  ],
  "End temperature, K": [
   "Endtemperatur, K",
-  "Temperatura finale, K"
+  "Temperatura finale, K",
+  "ਅਖ਼ੀਰਲਾ ਤਾਪਮਾਨ, K"
  ],
  "Filling takes # minutes": [
   "Das Füllen dauert # Minuten",
-  "Il riempimento dura # minuti"
+  "Il riempimento dura # minuti",
+  "ਭਰਨ ’ਚ # ਮਿੰਟ ਲੱਗਦੇ ਨੇ"
  ],
  "Gas constant of hydrogen": [
   "Gaskonstante von Wasserstoff",
@@ -81,11 +99,13 @@
  ],
  "Good to know": [
   "Hinweise",
-  "Note"
+  "Note",
+  "ਯਾਦ ਰੱਖੋ"
  ],
  "Guess first: the hydrogen flows in at # K, colder than the # K in the vessel. Does the vessel cool down?": [
   "Raten Sie zuerst: Der Wasserstoff strömt mit # K ein, kälter als die # K im Tank. Kühlt der Tank ab?",
-  "Provate a indovinare: l'idrogeno entra a # K, più freddo dei # K nel serbatoio. Il serbatoio si raffredda?"
+  "Provate a indovinare: l'idrogeno entra a # K, più freddo dei # K nel serbatoio. Il serbatoio si raffredda?",
+  "ਪਹਿਲਾਂ ਸੋਚੋ: ਅੰਦਰ ਆਉਂਦੀ ਹਾਈਡ੍ਰੋਜਨ # K ਦੀ ਆ, ਸਿਲੰਡਰ ਦੇ # K ਤੋਂ ਠੰਢੀ। ਕੀ ਸਿਲੰਡਰ ਠੰਢਾ ਹੁੰਦਾ ਆ?"
  ],
  "Heat capacity ratio": [
   "Verhältnis der Wärmekapazitäten",
@@ -93,31 +113,38 @@
  ],
  "Hydrogen": [
   "Wasserstoff",
-  "Idrogeno"
+  "Idrogeno",
+  "ਹਾਈਡ੍ਰੋਜਨ"
  ],
  "Hydrogen in the vessel": [
   "Wasserstoff im Tank",
-  "Idrogeno nel serbatoio"
+  "Idrogeno nel serbatoio",
+  "ਸਿਲੰਡਰ ’ਚ ਹਾਈਡ੍ਰੋਜਨ"
  ],
  "Hydrogen in the vessel, kg": [
   "Wasserstoff im Tank, kg",
-  "Idrogeno nel serbatoio, kg"
+  "Idrogeno nel serbatoio, kg",
+  "ਸਿਲੰਡਰ ’ਚ ਹਾਈਡ੍ਰੋਜਨ, ਕਿਲੋ"
  ],
  "Hydrogen is treated as an ideal gas, which is clearly wrong at # bar. No heat reaches the wall, so a real vessel would warm less. There is no control or safety system.": [
   "Wasserstoff wird als ideales Gas behandelt, was bei # bar deutlich falsch ist. Keine Wärme erreicht die Wand, daher würde sich ein echter Tank weniger erwärmen. Es gibt keine Regelung und kein Sicherheitssystem.",
-  "L'idrogeno è trattato come gas ideale, il che a # bar è chiaramente sbagliato. Nessun calore raggiunge la parete, quindi un serbatoio reale si scalderebbe meno. Non ci sono sistemi di controllo o di sicurezza."
+  "L'idrogeno è trattato come gas ideale, il che a # bar è chiaramente sbagliato. Nessun calore raggiunge la parete, quindi un serbatoio reale si scalderebbe meno. Non ci sono sistemi di controllo o di sicurezza.",
+  "ਇੱਥੇ ਹਾਈਡ੍ਰੋਜਨ ਨੂੰ ਸਾਦੀ ਗੈਸ ਮੰਨਿਆ ਆ, ਜੋ # ਬਾਰ ’ਤੇ ਸਾਫ਼ ਗ਼ਲਤ ਆ। ਗਰਮੀ ਕੰਧ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਦੀ, ਇਸ ਲਈ ਅਸਲੀ ਸਿਲੰਡਰ ਇਸ ਤੋਂ ਘੱਟ ਗਰਮ ਹੋਵੇਗਾ। ਇਸ ’ਚ ਕੋਈ ਕੰਟਰੋਲ ਜਾਂ ਸੁਰੱਖਿਆ ਪ੍ਰਬੰਧ ਨਹੀਂ ਆ।"
  ],
  "I filled each vessel to # bar from a different starting pressure. For an almost empty vessel the end temperature comes close to # times the inlet temperature, here # K.": [
   "Ich habe jeden Tank von einem anderen Anfangsdruck auf # bar gefüllt. Bei einem fast leeren Tank kommt die Endtemperatur dem #-Fachen der Einlasstemperatur nahe, hier # K.",
-  "Ho riempito ogni serbatoio fino a # bar partendo da pressioni diverse. Per un serbatoio quasi vuoto la temperatura finale si avvicina a # volte quella di ingresso, qui # K."
+  "Ho riempito ogni serbatoio fino a # bar partendo da pressioni diverse. Per un serbatoio quasi vuoto la temperatura finale si avvicina a # volte quella di ingresso, qui # K.",
+  "ਹਰ ਸਿਲੰਡਰ # ਬਾਰ ਤੱਕ ਭਰਿਆ ਆ, ਪਰ ਸ਼ੁਰੂ ਦਾ ਦਬਾਅ ਵੱਖ-ਵੱਖ ਆ। ਕਰੀਬ ਖ਼ਾਲੀ ਸਿਲੰਡਰ ’ਚ ਅਖ਼ੀਰਲਾ ਤਾਪਮਾਨ ਆਉਂਦੀ ਗੈਸ ਦੇ ਤਾਪਮਾਨ ਦਾ ਕਰੀਬ # ਗੁਣਾ ਹੁੰਦਾ ਆ, ਇੱਥੇ # K।"
  ],
  "I made this on my own, outside my courses. Nobody has peer reviewed it and it is not a university publication, so please do not use it for design or investment decisions.": [
   "Ich habe das selbstständig gemacht, außerhalb meiner Kurse. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität. Bitte nutzen Sie es nicht für Planung oder Investitionen.",
-  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti."
+  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti.",
+  "ਇਹ ਕੰਮ ਪੜ੍ਹਾਈ ਤੋਂ ਵੱਖ, ਆਪਣੇ ਆਪ ਕੀਤਾ ਆ। ਕਿਸੇ ਮਾਹਿਰ ਨੇ ਇਸ ਦੀ ਪਰਖ ਨਹੀਂ ਕੀਤੀ ਤੇ ਇਹ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਪ੍ਰਕਾਸ਼ਨ ਨਹੀਂ। ਇਸ ਲਈ ਇਸ ਦੇ ਸਹਾਰੇ ਕੋਈ ਕਾਰਖ਼ਾਨਾ ਨਾ ਬਣਾਓ ਤੇ ਪੈਸਾ ਨਾ ਲਾਓ।"
  ],
  "If you have ever pumped up a bicycle tyre, you know the pump gets warm. A hydrogen vessel does the same when it is filled. I follow one vessel here from # to # bar.": [
   "Wer schon einmal einen Fahrradreifen aufgepumpt hat, weiß: Die Pumpe wird warm. Ein Wasserstofftank macht beim Füllen dasselbe. Ich begleite hier einen Tank von # bis # bar.",
-  "Chi ha gonfiato una gomma di bicicletta sa che la pompa si scalda. Un serbatoio di idrogeno fa lo stesso quando lo si riempie. Qui ne seguo uno da # a # bar."
+  "Chi ha gonfiato una gomma di bicicletta sa che la pompa si scalda. Un serbatoio di idrogeno fa lo stesso quando lo si riempie. Qui ne seguo uno da # a # bar.",
+  "ਸਾਈਕਲ ’ਚ ਹਵਾ ਭਰਨ ਵੇਲੇ ਪੰਪ ਗਰਮ ਹੋ ਜਾਂਦਾ ਆ। ਹਾਈਡ੍ਰੋਜਨ ਦਾ ਸਿਲੰਡਰ ਵੀ ਭਰਨ ਵੇਲੇ ਇਸੇ ਤਰ੍ਹਾਂ ਗਰਮ ਹੁੰਦਾ ਆ। ਇੱਥੇ ਇੱਕ ਸਿਲੰਡਰ # ਤੋਂ # ਬਾਰ ਤੱਕ ਭਰਿਆ ਜਾਂਦਾ ਆ।"
  ],
  "Incoming hydrogen": [
   "Einströmender Wasserstoff",
@@ -125,11 +152,13 @@
  ],
  "Inlet temperature": [
   "Einlasstemperatur",
-  "Temperatura di ingresso"
+  "Temperatura di ingresso",
+  "ਆਉਂਦੀ ਗੈਸ ਦਾ ਤਾਪਮਾਨ"
  ],
  "Inlet temperature, K": [
   "Einlasstemperatur, K",
-  "Temperatura di ingresso, K"
+  "Temperatura di ingresso, K",
+  "ਆਉਂਦੀ ਗੈਸ ਦਾ ਤਾਪਮਾਨ, K"
  ],
  "Input": [
   "Eingabe",
@@ -141,57 +170,71 @@
  ],
  "LinkedIn": [
   "=",
+  "=",
   "="
  ],
  "Minutes after the start": [
   "Minuten nach dem Start",
-  "Minuti dopo l'inizio"
+  "Minuti dopo l'inizio",
+  "ਸ਼ੁਰੂ ਤੋਂ ਬਾਅਦ ਮਿੰਟ"
  ],
  "No. In this model it warms to # K, about # °C, because no heat can leave the vessel.": [
   "Nein. In diesem Modell erwärmt er sich auf # K, etwa # °C, weil keine Wärme den Tank verlassen kann.",
-  "No. In questo modello si scalda fino a # K, circa # °C, perché il calore non può uscire dal serbatoio."
+  "No. In questo modello si scalda fino a # K, circa # °C, perché il calore non può uscire dal serbatoio.",
+  "ਨਹੀਂ। ਇਸ ਹਿਸਾਬ ’ਚ ਉਹ # K ਤੱਕ, ਯਾਨੀ ਕਰੀਬ # °C ਤੱਕ, ਗਰਮ ਹੁੰਦਾ ਆ, ਕਿਉਂਕਿ ਗਰਮੀ ਬਾਹਰ ਨਹੀਂ ਨਿਕਲ ਸਕਦੀ।"
  ],
  "ORCID": [
+  "=",
   "=",
   "="
  ],
  "Parts of this page": [
   "Teile dieser Seite",
-  "Parti di questa pagina"
+  "Parti di questa pagina",
+  "ਇਸ ਸਫ਼ੇ ਦੇ ਹਿੱਸੇ"
  ],
  "Play again": [
   "Noch einmal",
-  "Ripeti"
+  "Ripeti",
+  "ਫਿਰ ਚਲਾਓ"
  ],
  "Pressure at the start": [
   "Anfangsdruck",
-  "Pressione iniziale"
+  "Pressione iniziale",
+  "ਸ਼ੁਰੂ ਦਾ ਦਬਾਅ"
  ],
  "Pressure at the start, bar": [
   "Anfangsdruck, bar",
-  "Pressione iniziale, bar"
+  "Pressione iniziale, bar",
+  "ਸ਼ੁਰੂ ਦਾ ਦਬਾਅ, ਬਾਰ"
  ],
  "Pressure in the vessel, bar": [
   "Druck im Tank, bar",
-  "Pressione nel serbatoio, bar"
+  "Pressione nel serbatoio, bar",
+  "ਸਿਲੰਡਰ ਦਾ ਦਬਾਅ, ਬਾਰ"
  ],
  "Prices": [
   "Preise",
-  "Prezzi"
+  "Prezzi",
+  "ਭਾਅ"
  ],
  "Programs": [
   "Programme",
-  "Programmi"
+  "Programmi",
+  "ਪ੍ਰੋਗਰਾਮ"
  ],
  "R. S. Rademaker": [
+  "=",
   "=",
   "="
  ],
  "Rajat Kumar": [
   "=",
-  "="
+  "=",
+  "ਰਜੱਤ ਕੁਮਾਰ"
  ],
  "ResearchGate": [
+  "=",
   "=",
   "="
  ],
@@ -201,7 +244,8 @@
  ],
  "Sources": [
   "Quellen",
-  "Fonti"
+  "Fonti",
+  "ਸਰੋਤ"
  ],
  "Start": [
   "Anfang",
@@ -209,43 +253,53 @@
  ],
  "TU Delft, #": [
   "=",
+  "=",
   "="
  ],
  "Temperature at # bar, K": [
   "Temperatur bei # bar, K",
-  "Temperatura a # bar, K"
+  "Temperatura a # bar, K",
+  "# ਬਾਰ ’ਤੇ ਤਾਪਮਾਨ, K"
  ],
  "Temperature, K": [
   "Temperatur, K",
-  "Temperatura, K"
+  "Temperatura, K",
+  "ਤਾਪਮਾਨ, K"
  ],
  "Text, figures and code: MIT licence.": [
   "Text, Bilder und Code: MIT-Lizenz.",
-  "Testo, figure e codice: licenza MIT."
+  "Testo, figure e codice: licenza MIT.",
+  "ਲਿਖਤ, ਤਸਵੀਰਾਂ ਤੇ ਕੋਡ: MIT ਲਾਇਸੈਂਸ।"
  ],
  "Thank you to the author. I took only the topic from this work. The model, the numbers and the text here are my own.": [
   "Danke an die Autorin oder den Autor. Ich habe aus dieser Arbeit nur das Thema übernommen. Modell, Zahlen und Text hier sind von mir.",
-  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei."
+  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei.",
+  "ਲੇਖਕ ਦਾ ਧੰਨਵਾਦ। ਇਸ ਕੰਮ ਤੋਂ ਸਿਰਫ਼ ਵਿਸ਼ਾ ਲਿਆ ਆ। ਹਿਸਾਬ, ਅੰਕੜੇ ਤੇ ਲਿਖਤ ਮੇਰੇ ਆਪਣੇ ਨੇ।"
  ],
  "The gas warms from # to # K": [
   "Das Gas erwärmt sich von # auf # K",
-  "Il gas si scalda da # a # K"
+  "Il gas si scalda da # a # K",
+  "ਗੈਸ # ਤੋਂ # K ਤੱਕ ਗਰਮ ਹੁੰਦੀ ਆ"
  ],
  "This surface shows all slider settings at once. You can drag it around. The orange point is your current setting.": [
   "Diese Fläche zeigt alle Einstellungen der Regler auf einmal. Zum Drehen ziehen. Der orange Punkt ist Ihre aktuelle Einstellung.",
-  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale."
+  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale.",
+  "ਇਹ ਤਸਵੀਰ ਦੋਵਾਂ ਬਟਨਾਂ ਦੇ ਸਾਰੇ ਨਤੀਜੇ ਦਿਖਾਉਂਦੀ ਆ। ਇਸ ਨੂੰ ਉਂਗਲ ਨਾਲ ਘੁਮਾ ਸਕਦੇ ਹੋ। ਸੰਤਰੀ ਬਿੰਦੂ ਤੁਹਾਡੀ ਚੋਣ ਆ।"
  ],
  "Try it": [
   "Testen",
-  "Provate"
+  "Provate",
+  "ਅਜ਼ਮਾਓ"
  ],
  "Try it yourself": [
   "Probieren Sie es aus",
-  "Provate voi"
+  "Provate voi",
+  "ਆਪ ਅਜ਼ਮਾਓ"
  ],
  "Turn once": [
   "Einmal drehen",
-  "Ruota una volta"
+  "Ruota una volta",
+  "ਇੱਕ ਵਾਰ ਘੁਮਾਓ"
  ],
  "Value": [
   "Wert",
@@ -257,17 +311,21 @@
  ],
  "What the model leaves out": [
   "Was im Modell fehlt",
-  "Che cosa manca nel modello"
+  "Che cosa manca nel modello",
+  "ਇਸ ਹਿਸਾਬ ’ਚ ਕੀ ਨਹੀਂ ਆ"
  ],
  "Whose work inspired this": [
   "Welche Arbeit mich angeregt hat",
-  "Il lavoro che mi ha ispirato"
+  "Il lavoro che mi ha ispirato",
+  "ਇਹ ਵਿਚਾਰ ਕਿਸ ਦੇ ਕੰਮ ਤੋਂ ਆਇਆ"
  ],
  "Why does a hydrogen vessel get hot when you fill it?": [
   "Warum wird ein Wasserstofftank beim Füllen heiß?",
-  "Perché un serbatoio di idrogeno si scalda quando lo si riempie?"
+  "Perché un serbatoio di idrogeno si scalda quando lo si riempie?",
+  "ਹਾਈਡ੍ਰੋਜਨ ਭਰਨ ਵੇਲੇ ਸਿਲੰਡਰ ਗਰਮ ਕਿਉਂ ਹੁੰਦਾ ਆ?"
  ],
  "bar": [
+  "=",
   "=",
   "="
  ],
