@@ -123,6 +123,11 @@ Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099]
 - [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
 - [Can the waste heat of an electrolyzer warm homes?](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
 
+## Questions and thanks
+
+- **A question or a mistake?** [Open an issue](https://github.com/errajat060/compressed-hydrogen-bunkering/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
+- **Was it useful?** A star helps other people find it. If you use a number, a figure or code, please cite it: GitHub shows "Cite this repository" on the right.
+
 ## Licence
 
 Original project code is licensed under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. This does not grant rights to the referenced source or other third-party materials.
