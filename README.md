@@ -8,6 +8,8 @@
 
 **[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-compressed-hydrogen-bunkering)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
+**Read this study on one page:** [English](https://errajat060.github.io/compressed-hydrogen-bunkering/) · [Deutsch](https://errajat060.github.io/compressed-hydrogen-bunkering/de/) · [Italiano](https://errajat060.github.io/compressed-hydrogen-bunkering/it/). The page can also read itself aloud.
+
 **A real project on this topic:** [the planned ammonia terminal in Wilhelmshaven](https://errajat060.github.io/energy-modelling-projects/hub/#case-wilhelmshaven). It belongs to other companies. My case study has the published facts, sources and one calculation.
 
 [![Tests](https://github.com/errajat060/compressed-hydrogen-bunkering/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/compressed-hydrogen-bunkering/actions/workflows/tests.yml)

@@ -1,0 +1,282 @@
+{
+ "# J/(kg K)": [
+  "=",
+  "="
+ ],
+ "# K (# °C) with # kg in the vessel": [
+  "# K (# °C) mit # kg im Tank",
+  "# K (# °C) con # kg nel serbatoio"
+ ],
+ "# K, # kg/s": [
+  "=",
+  "="
+ ],
+ "# bar": [
+  "=",
+  "="
+ ],
+ "# bar absolute, # K": [
+  "# bar absolut, # K",
+  "# bar assoluti, # K"
+ ],
+ ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. I built this small model to learn the topic. The inputs are made up and I have not checked it against measurements.": [
+  ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Ich habe dieses kleine Modell gebaut, um das Thema zu lernen. Die Eingaben sind erfunden und ich habe es nicht mit Messungen verglichen.",
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure."
+ ],
+ "All projects and case studies": [
+  "Alle Projekte und Fallstudien",
+  "Tutti i progetti e casi di studio"
+ ],
+ "All results in #D": [
+  "Alle Ergebnisse in #D",
+  "Tutti i risultati in #D"
+ ],
+ "An emptier vessel gets hotter": [
+  "Ein leererer Tank wird heißer",
+  "Un serbatoio più vuoto si scalda di più"
+ ],
+ "Assessing the thermodynamic behavior of bunkering compressed hydrogen for inland cargo vessels": [
+  "=",
+  "="
+ ],
+ "At # bar, # % of the temperature rise has already happened. After that there is so much gas in the vessel that a bit more hardly changes the temperature.": [
+  "Bei # bar sind schon # % des Temperaturanstiegs geschehen. Danach ist so viel Gas im Tank, dass etwas mehr die Temperatur kaum noch ändert.",
+  "A # bar è già avvenuto il # % dell'aumento di temperatura. Poi nel serbatoio c'è così tanto gas che un po' di più cambia appena la temperatura."
+ ],
+ "At a constant # kg/s the mass grows from # to # kg. With a faster flow it would be done sooner, but just as hot, because my model loses no heat.": [
+  "Bei konstant # kg/s wächst die Masse von # auf # kg. Mit mehr Durchfluss ginge es schneller, aber genauso heiß, weil mein Modell keine Wärme verliert.",
+  "Con # kg/s costanti la massa cresce da # a # kg. Con un flusso maggiore finirebbe prima, ma ugualmente caldo, perché il mio modello non perde calore."
+ ],
+ "By": [
+  "Von",
+  "Di"
+ ],
+ "Change the temperature of the incoming gas and the pressure at the start. The vessel always starts at # K and ends at # bar.": [
+  "Ändern Sie die Temperatur des einströmenden Gases und den Anfangsdruck. Der Tank startet immer bei # K und endet bei # bar.",
+  "Cambiate la temperatura del gas in ingresso e la pressione iniziale. Il serbatoio parte sempre da # K e finisce a # bar."
+ ],
+ "Charts": [
+  "Kurven",
+  "Grafici"
+ ],
+ "Code and references": [
+  "Code und Quellen",
+  "Codice e fonti"
+ ],
+ "End temperature": [
+  "Endtemperatur",
+  "Temperatura finale"
+ ],
+ "End temperature, K": [
+  "Endtemperatur, K",
+  "Temperatura finale, K"
+ ],
+ "Filling takes # minutes": [
+  "Das Füllen dauert # Minuten",
+  "Il riempimento dura # minuti"
+ ],
+ "Gas constant of hydrogen": [
+  "Gaskonstante von Wasserstoff",
+  "Costante del gas idrogeno"
+ ],
+ "Good to know": [
+  "Hinweise",
+  "Note"
+ ],
+ "Guess first: the hydrogen flows in at # K, colder than the # K in the vessel. Does the vessel cool down?": [
+  "Raten Sie zuerst: Der Wasserstoff strömt mit # K ein, kälter als die # K im Tank. Kühlt der Tank ab?",
+  "Provate a indovinare: l'idrogeno entra a # K, più freddo dei # K nel serbatoio. Il serbatoio si raffredda?"
+ ],
+ "Heat capacity ratio": [
+  "Verhältnis der Wärmekapazitäten",
+  "Rapporto dei calori specifici"
+ ],
+ "Hydrogen": [
+  "Wasserstoff",
+  "Idrogeno"
+ ],
+ "Hydrogen in the vessel": [
+  "Wasserstoff im Tank",
+  "Idrogeno nel serbatoio"
+ ],
+ "Hydrogen in the vessel, kg": [
+  "Wasserstoff im Tank, kg",
+  "Idrogeno nel serbatoio, kg"
+ ],
+ "Hydrogen is treated as an ideal gas, which is clearly wrong at # bar. No heat reaches the wall, so a real vessel would warm less. There is no control or safety system.": [
+  "Wasserstoff wird als ideales Gas behandelt, was bei # bar deutlich falsch ist. Keine Wärme erreicht die Wand, daher würde sich ein echter Tank weniger erwärmen. Es gibt keine Regelung und kein Sicherheitssystem.",
+  "L'idrogeno è trattato come gas ideale, il che a # bar è chiaramente sbagliato. Nessun calore raggiunge la parete, quindi un serbatoio reale si scalderebbe meno. Non ci sono sistemi di controllo o di sicurezza."
+ ],
+ "I filled each vessel to # bar from a different starting pressure. For an almost empty vessel the end temperature comes close to # times the inlet temperature, here # K.": [
+  "Ich habe jeden Tank von einem anderen Anfangsdruck auf # bar gefüllt. Bei einem fast leeren Tank kommt die Endtemperatur dem #-Fachen der Einlasstemperatur nahe, hier # K.",
+  "Ho riempito ogni serbatoio fino a # bar partendo da pressioni diverse. Per un serbatoio quasi vuoto la temperatura finale si avvicina a # volte quella di ingresso, qui # K."
+ ],
+ "I made this on my own, outside my courses. Nobody has peer reviewed it and it is not a university publication, so please do not use it for design or investment decisions.": [
+  "Ich habe das selbstständig gemacht, außerhalb meiner Kurse. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität. Bitte nutzen Sie es nicht für Planung oder Investitionen.",
+  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti."
+ ],
+ "If you have ever pumped up a bicycle tyre, you know the pump gets warm. A hydrogen vessel does the same when it is filled. I follow one vessel here from # to # bar.": [
+  "Wer schon einmal einen Fahrradreifen aufgepumpt hat, weiß: Die Pumpe wird warm. Ein Wasserstofftank macht beim Füllen dasselbe. Ich begleite hier einen Tank von # bis # bar.",
+  "Chi ha gonfiato una gomma di bicicletta sa che la pompa si scalda. Un serbatoio di idrogeno fa lo stesso quando lo si riempie. Qui ne seguo uno da # a # bar."
+ ],
+ "Incoming hydrogen": [
+  "Einströmender Wasserstoff",
+  "Idrogeno in ingresso"
+ ],
+ "Inlet temperature": [
+  "Einlasstemperatur",
+  "Temperatura di ingresso"
+ ],
+ "Inlet temperature, K": [
+  "Einlasstemperatur, K",
+  "Temperatura di ingresso, K"
+ ],
+ "Input": [
+  "Eingabe",
+  "Dato"
+ ],
+ "Input values and where they come from": [
+  "Eingabewerte und ihre Quellen",
+  "Dati di ingresso e fonti"
+ ],
+ "LinkedIn": [
+  "=",
+  "="
+ ],
+ "Minutes after the start": [
+  "Minuten nach dem Start",
+  "Minuti dopo l'inizio"
+ ],
+ "No. In this model it warms to # K, about # °C, because no heat can leave the vessel.": [
+  "Nein. In diesem Modell erwärmt er sich auf # K, etwa # °C, weil keine Wärme den Tank verlassen kann.",
+  "No. In questo modello si scalda fino a # K, circa # °C, perché il calore non può uscire dal serbatoio."
+ ],
+ "ORCID": [
+  "=",
+  "="
+ ],
+ "Parts of this page": [
+  "Teile dieser Seite",
+  "Parti di questa pagina"
+ ],
+ "Play again": [
+  "Noch einmal",
+  "Ripeti"
+ ],
+ "Pressure at the start": [
+  "Anfangsdruck",
+  "Pressione iniziale"
+ ],
+ "Pressure at the start, bar": [
+  "Anfangsdruck, bar",
+  "Pressione iniziale, bar"
+ ],
+ "Pressure in the vessel, bar": [
+  "Druck im Tank, bar",
+  "Pressione nel serbatoio, bar"
+ ],
+ "Prices": [
+  "Preise",
+  "Prezzi"
+ ],
+ "Programs": [
+  "Programme",
+  "Programmi"
+ ],
+ "R. S. Rademaker": [
+  "=",
+  "="
+ ],
+ "Rajat Kumar": [
+  "=",
+  "="
+ ],
+ "ResearchGate": [
+  "=",
+  "="
+ ],
+ "Source": [
+  "Quelle",
+  "Fonte"
+ ],
+ "Sources": [
+  "Quellen",
+  "Fonti"
+ ],
+ "Start": [
+  "Anfang",
+  "Inizio"
+ ],
+ "TU Delft, #": [
+  "=",
+  "="
+ ],
+ "Temperature at # bar, K": [
+  "Temperatur bei # bar, K",
+  "Temperatura a # bar, K"
+ ],
+ "Temperature, K": [
+  "Temperatur, K",
+  "Temperatura, K"
+ ],
+ "Text, figures and code: MIT licence.": [
+  "Text, Bilder und Code: MIT-Lizenz.",
+  "Testo, figure e codice: licenza MIT."
+ ],
+ "Thank you to the author. I took only the topic from this work. The model, the numbers and the text here are my own.": [
+  "Danke an die Autorin oder den Autor. Ich habe aus dieser Arbeit nur das Thema übernommen. Modell, Zahlen und Text hier sind von mir.",
+  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei."
+ ],
+ "The gas warms from # to # K": [
+  "Das Gas erwärmt sich von # auf # K",
+  "Il gas si scalda da # a # K"
+ ],
+ "This surface shows all slider settings at once. You can drag it around. The orange point is your current setting.": [
+  "Diese Fläche zeigt alle Einstellungen der Regler auf einmal. Zum Drehen ziehen. Der orange Punkt ist Ihre aktuelle Einstellung.",
+  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale."
+ ],
+ "Try it": [
+  "Testen",
+  "Provate"
+ ],
+ "Try it yourself": [
+  "Probieren Sie es aus",
+  "Provate voi"
+ ],
+ "Turn once": [
+  "Einmal drehen",
+  "Ruota una volta"
+ ],
+ "Value": [
+  "Wert",
+  "Valore"
+ ],
+ "Vessel volume": [
+  "Tankvolumen",
+  "Volume del serbatoio"
+ ],
+ "What the model leaves out": [
+  "Was im Modell fehlt",
+  "Che cosa manca nel modello"
+ ],
+ "Whose work inspired this": [
+  "Welche Arbeit mich angeregt hat",
+  "Il lavoro che mi ha ispirato"
+ ],
+ "Why does a hydrogen vessel get hot when you fill it?": [
+  "Warum wird ein Wasserstofftank beim Füllen heiß?",
+  "Perché un serbatoio di idrogeno si scalda quando lo si riempie?"
+ ],
+ "bar": [
+  "=",
+  "="
+ ],
+ "own assumption": [
+  "eigene Annahme",
+  "ipotesi propria"
+ ],
+ "rounded textbook value": [
+  "gerundeter Lehrbuchwert",
+  "valore da manuale arrotondato"
+ ]
+}
