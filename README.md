@@ -6,7 +6,9 @@
 
 <a href="https://errajat060.github.io/energy-modelling-projects/#watch-compressed-hydrogen-bunkering"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/compressed-hydrogen-bunkering.svg" width="560" alt="Moving drawing. Hydrogen flows into the vessel. The gas inside is pressed together and warms up. At 350 bar it has 385 K, or 396 K with real gas properties."></a>
 
-**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-compressed-hydrogen-bunkering)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-compressed-hydrogen-bunkering)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
+
+**A real project on this topic:** [the planned ammonia terminal in Wilhelmshaven](https://errajat060.github.io/energy-modelling-projects/hub/#case-wilhelmshaven). It belongs to other companies. My case study has the published facts, sources and one calculation.
 
 [![Tests](https://github.com/errajat060/compressed-hydrogen-bunkering/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/compressed-hydrogen-bunkering/actions/workflows/tests.yml)
 [![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/compressed-hydrogen-bunkering/)
