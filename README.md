@@ -82,7 +82,7 @@ To run one headless, single-computational-thread MATLAB session and compare five
 python3 tests/compare_matlab.py /Applications/MATLAB_R2026b.app/bin/matlab
 ```
 
-The example, zero-duration, cooling, faster-flow and custom-property cases agreed with Python on macOS using MATLAB 26.2.0.3386108 (R2026b), to a relative tolerance of 1e-11. This is a cross-check of implementations, **not empirical validation**.
+The example, zero-duration, cooling, faster-flow and custom-property cases agreed with Python using MATLAB 26.2.0.3386108 (R2026b), to a relative tolerance of 1e-11. This is a cross-check of implementations, **not empirical validation**.
 
 ## Model and solution
 
@@ -102,13 +102,18 @@ Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099]
 
 ## Software and methods used
 
+<details>
+<summary>Show the software and versions</summary>
+
 | Software or method | Contribution |
 |---|---|
-| Python 3.14.6 | Language and runtime used to run the example and independent numerical check on macOS. |
+| Python 3.14.6 | Language and runtime used to run the example and independent numerical check. |
 | Python standard library | `dataclasses` and `math` support the model; `unittest` runs its tests. No third-party Python packages are required. Python has its [own license](https://docs.python.org/3/license.html). |
 | MATLAB 26.2.0.3386108 (R2026b) | Independent implementation and one headless, single-computational-thread cross-check; requires a separate MATLAB license. |
 | GitHub Copilot desktop app 1.8.0 | AI-assisted development, documentation and verification in this session. |
 | Analytical solution | The production calculation uses the closed-form mass and energy balances, not a numerical or optimization solver. A separate Python explicit-Euler integration was used as a consistency check, not as measured validation. |
+
+</details>
 
 ## Limits
 
