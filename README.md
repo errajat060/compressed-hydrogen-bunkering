@@ -131,6 +131,8 @@ Original project code copyright holder: Rajat Kumar, [ORCID 0009-0009-8115-8099]
 <!-- related -->
 ## Related projects
 
+- [From which distance is liquid hydrogen cheaper on the road than compressed hydrogen?](https://github.com/errajat060/hydrogen-truck-liquid-or-gas)
+- [How much does a store help a hydrogen station for forklifts?](https://github.com/errajat060/hydrogen-forklift-station-buffer)
 - [Does a metal hydride tank need a heater?](https://github.com/errajat060/metal-hydride-tank-heat-transfer)
 - [How long do trucks wait at a hydrogen station?](https://github.com/errajat060/hydrogen-truck-station-queue)
 - [How much hydrogen fits through an old gas pipe?](https://github.com/errajat060/hydrogen-pipeline-repurposing)
